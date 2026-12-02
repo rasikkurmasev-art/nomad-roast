@@ -287,7 +287,8 @@
   }
   function guideCard(g) {
     var d = g[S.lang];
-    return '<a class="gcard" href="#guide-' + g.id + '"><div class="gcard__art" style="background:' + g.color + '">' + Art.cup() + '</div><div class="gcard__body"><p class="eyebrow">' + g.time + ' ' + t('min') + ' · ' + g.ratio + '</p><h3>' + esc(d.title) + '</h3><p>' + esc(d.lead) + '</p><span class="link-arrow">' + t('guide.read') + ' →</span></div></a>';
+    return '<a class="gcard" href="#guide-' + g.id + '"><div class="gcard__art" style="background:' + g.color + '"><span class="gcard__time">' + g.time + ' ' + t('min') + '</span>' + Art.cup() + '</div>' +
+      '<div class="gcard__body"><p class="gcard__ratio">' + t('guide.ratio') + ' ' + g.ratio + ' · ' + g.temp + '</p><h3>' + esc(d.title) + '</h3><p class="gcard__lead">' + esc(d.lead) + '</p><span class="gcard__btn">' + t('guide.read') + ' <i>→</i></span></div></a>';
   }
 
   /* ---------- Квиз ---------- */
