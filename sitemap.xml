@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Сайт — SPA с маршрутами по hash (#catalog и т.д.), поэтому поисковики видят одну страницу.
+     Для полноценной индексации разделов в продакшене нужны history API или SSR (Next.js). -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://rasikkurmasev-art.github.io/nomad-roast/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

@@ -42,11 +42,13 @@ const dyn = {
   'quiz.q.': ['method', 'taste', 'grinder'],
   'f.': ['method', 'region', 'taste', 'format'],
   'p.': ['acc-v60', 'acc-filters', 'acc-scale', 'acc-kettle'], 'pd.': ['acc-v60', 'acc-filters', 'acc-scale', 'acc-kettle'],
-  'sb.s': ['1', '2', '3', '4']
+  'sb.s': ['1', '2', '3', '4'],
+  'legal.offer.': ['title', 'p1', 'p2', 'p3'], 'legal.privacy.': ['title', 'p1', 'p2', 'p3'],
+  'meta.': ['home', 'catalog', 'sub', 'guide', 'about', 'default']
 };
 Object.keys(dyn).forEach((p) => dyn[p].forEach((v) => used.add(p + v)));
 [...data.matchAll(/notes: \[([^\]]+)\]/g)].forEach((m) => m[1].split(',').forEach((n) => used.add('n.' + n.trim().replace(/'/g, ''))));
-['acc.active', 'acc.paused', 'acc.pause', 'acc.resume', 'toast.paused', 'toast.resumed'].forEach((k) => used.add(k));
+['pp.perk1', 'pp.perk3', 'legal.demo', 'theme.dark', 'theme.light', 'acc.active', 'acc.paused', 'acc.pause', 'acc.resume', 'toast.paused', 'toast.resumed'].forEach((k) => used.add(k));
 
 const missing = [...used].filter((k) => !(k in I18N.ru));
 if (missing.length) fail('keys used in code but not defined: ' + missing.join(', '));

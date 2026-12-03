@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Замените домен на ваш после публикации
+Sitemap: https://rasikkurmasev-art.github.io/nomad-roast/sitemap.xml

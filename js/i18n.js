@@ -64,7 +64,7 @@ const I18N = {
     'p.acc-v60': 'Воронка V60 керамика', 'p.acc-filters': 'Бумажные фильтры V60 ×100', 'p.acc-scale': 'Весы для заваривания 0,1 г', 'p.acc-kettle': 'Чайник с гусиной шеей 0,9 л',
 
     'pp.photo': 'Фото', 'pp.buy': 'Тип покупки', 'pp.once': 'Разовая покупка', 'pp.sub': 'По подписке', 'pp.weight': 'Вес', 'pp.grind': 'Помол',
-    'pp.perk1': 'Дата обжарки на каждой пачке', 'pp.perk2': 'Бесплатная доставка от 15 000 ₸', 'pp.cross': 'С этим товаром покупают',
+    'pp.perk1': 'Дата обжарки на каждой пачке', 'pp.perk3': 'Гарантия 12 месяцев', 'pp.perk2': 'Бесплатная доставка от 15 000 ₸', 'pp.cross': 'С этим товаром покупают',
     'spec.country': 'Страна', 'spec.alt': 'Высота произрастания', 'spec.m': 'м', 'spec.proc': 'Обработка', 'spec.q': 'Оценка Q-грейдера', 'spec.roast': 'Обжарка', 'spec.roastV': 'Каждый вторник', 'spec.pack': 'В упаковке',
     'pd.coffee': '{name}: {country}, обработка {proc}. В чашке: {notes}. Обжариваем небольшими партиями под ваш способ заваривания.',
     'pd.drip': 'Свежемолотый кофе в удобном дрип-пакете: повесьте на чашку, залейте горячей водой и наслаждайтесь за три минуты.',
@@ -114,7 +114,25 @@ const I18N = {
 
     'footer.about': 'Спешелти-кофе с обжаркой в Алматы и доставкой по Казахстану.', 'footer.nav': 'Разделы', 'footer.contacts': 'Контакты',
     'footer.addr': 'Алматы, пр. Абая, 10', 'footer.hours': 'Ежедневно 9:00–20:00', 'footer.news': 'Рассылка', 'footer.newsText': 'Скидка 10% на первый заказ за подписку.',
-    'footer.subscribe': 'Подписаться', 'footer.ok': 'Готово! Ваш промокод: NOMAD10', 'footer.offer': 'Оферта', 'footer.privacy': 'Конфиденциальность', 'footer.demo': 'демо-сайт для портфолио'
+    'footer.subscribe': 'Подписаться', 'footer.ok': 'Готово! Ваш промокод: NOMAD10', 'footer.offer': 'Оферта', 'footer.privacy': 'Конфиденциальность', 'footer.demo': 'демо-сайт для портфолио',
+    'theme.dark': 'Включить тёмную тему',
+    'theme.light': 'Включить светлую тему',
+    'cart.aria': 'Корзина, товаров: {n}',
+    'meta.home': 'Свежая обжарка спешелти-кофе каждую неделю с доставкой по Казахстану. Зерно, дрип-пакеты, аксессуары и подписка со скидкой 15%.',
+    'meta.catalog': 'Каталог спешелти-кофе: зерно 250 г и 1 кг, дрип-пакеты и аксессуары. Фильтры по способу заваривания, региону и вкусу.',
+    'meta.sub': 'Конструктор подписки на кофе: выберите объём, вкус и график доставки, скидка 15% на каждую доставку.',
+    'meta.guide': 'Гид по завариванию кофе: воронка V60, френч-пресс и турка. Пошаговые инструкции с пропорциями и температурой.',
+    'meta.about': 'Nomad Roast: обжарщики спешелти-кофе из Алматы. Работаем с фермерами напрямую, обжариваем небольшими партиями.',
+    'meta.default': 'Nomad Roast: спешелти-кофе с доставкой и подпиской.',
+    'legal.demo': 'Демо-текст для портфолио, не является юридическим документом.',
+    'legal.offer.title': 'Публичная оферта',
+    'legal.offer.p1': '1. Настоящий документ является публичным предложением Nomad Roast (вымышленная компания) заключить договор купли-продажи товаров, представленных на сайте.',
+    'legal.offer.p2': '2. Заказ считается принятым после подтверждения оформления на сайте. Цена указана в тенге. Доставка оплачивается отдельно и бесплатна при сумме заказа от 15 000 ₸.',
+    'legal.offer.p3': '3. Подписка действует до отмены в личном кабинете. Паузу или отмену можно оформить в любой момент без штрафов, последующие доставки отменяются.',
+    'legal.privacy.title': 'Политика конфиденциальности',
+    'legal.privacy.p1': '1. Мы собираем только данные, необходимые для выполнения заказа: имя, телефон, email и адрес доставки.',
+    'legal.privacy.p2': '2. В этой демо-версии данные хранятся только в вашем браузере (localStorage) и никуда не передаются.',
+    'legal.privacy.p3': '3. В реальном проекте данные хранятся на защищённых серверах и передаются только службам доставки и платёжным системам. Удаление данных можно запросить в любой момент.'
   },
 
   kk: {
@@ -181,7 +199,7 @@ const I18N = {
     'p.acc-v60': 'V60 воронкасы, керамика', 'p.acc-filters': 'V60 қағаз сүзгілері ×100', 'p.acc-scale': 'Демдеуге арналған таразы 0,1 г', 'p.acc-kettle': 'Қаз мойын шәйнегі 0,9 л',
 
     'pp.photo': 'Фото', 'pp.buy': 'Сатып алу түрі', 'pp.once': 'Бір реттік сатып алу', 'pp.sub': 'Жазылыммен', 'pp.weight': 'Салмағы', 'pp.grind': 'Ұнтақтау',
-    'pp.perk1': 'Әр қаптамада қуыру күні', 'pp.perk2': '15 000 ₸-ден тегін жеткізу', 'pp.cross': 'Бұл тауармен бірге алады',
+    'pp.perk1': 'Әр қаптамада қуыру күні', 'pp.perk3': '12 ай кепілдік', 'pp.perk2': '15 000 ₸-ден тегін жеткізу', 'pp.cross': 'Бұл тауармен бірге алады',
     'spec.country': 'Ел', 'spec.alt': 'Өсу биіктігі', 'spec.m': 'м', 'spec.proc': 'Өңдеу', 'spec.q': 'Q-грейдер бағасы', 'spec.roast': 'Қуыру', 'spec.roastV': 'Әр сейсенбі', 'spec.pack': 'Қаптамада',
     'pd.coffee': '{name}: {country}, өңдеу: {proc}. Тостағанда: {notes}. Демдеу тәсіліңізге қарай шағын партиялармен қуырамыз.',
     'pd.drip': 'Ыңғайлы дрип-пакеттегі жаңа ұнтақталған кофе: тостағанға іліп, ыстық су құйыңыз да, үш минутта рахаттаныңыз.',
@@ -231,7 +249,25 @@ const I18N = {
 
     'footer.about': 'Алматыда қуырылатын және Қазақстан бойынша жеткізілетін спешелти-кофе.', 'footer.nav': 'Бөлімдер', 'footer.contacts': 'Байланыс',
     'footer.addr': 'Алматы, Абай даңғ., 10', 'footer.hours': 'Күн сайын 9:00–20:00', 'footer.news': 'Таратылым', 'footer.newsText': 'Жазылғаны үшін алғашқы тапсырысқа 10% жеңілдік.',
-    'footer.subscribe': 'Жазылу', 'footer.ok': 'Дайын! Промокодыңыз: NOMAD10', 'footer.offer': 'Оферта', 'footer.privacy': 'Құпиялылық', 'footer.demo': 'портфолиоға арналған демо-сайт'
+    'footer.subscribe': 'Жазылу', 'footer.ok': 'Дайын! Промокодыңыз: NOMAD10', 'footer.offer': 'Оферта', 'footer.privacy': 'Құпиялылық', 'footer.demo': 'портфолиоға арналған демо-сайт',
+    'theme.dark': 'Қараңғы тақырыпты қосу',
+    'theme.light': 'Жарық тақырыпты қосу',
+    'cart.aria': 'Себет, тауар саны: {n}',
+    'meta.home': 'Қазақстан бойынша жеткізілетін, апта сайын жаңа қуырылған спешелти-кофе. Дән, дрип-пакеттер, аксессуарлар және 15% жеңілдікпен жазылым.',
+    'meta.catalog': 'Спешелти-кофе каталогы: 250 г және 1 кг дән, дрип-пакеттер мен аксессуарлар. Демдеу тәсілі, аймақ және дәм бойынша сүзгілер.',
+    'meta.sub': 'Кофе жазылымының конструкторы: көлемін, дәмін және жеткізу кестесін таңдаңыз, әр жеткізуге 15% жеңілдік.',
+    'meta.guide': 'Кофе демдеу нұсқаулығы: V60 воронкасы, француз-пресс және түрік. Пропорциясы мен температурасы көрсетілген қадамдық нұсқаулар.',
+    'meta.about': 'Nomad Roast: Алматыдағы спешелти-кофе қуырушылары. Фермерлермен тікелей жұмыс істейміз, шағын партиялармен қуырамыз.',
+    'meta.default': 'Nomad Roast: жеткізу және жазылымы бар спешелти-кофе.',
+    'legal.demo': 'Портфолиоға арналған демо-мәтін, заңды құжат емес.',
+    'legal.offer.title': 'Жария оферта',
+    'legal.offer.p1': '1. Осы құжат Nomad Roast (ойдан шығарылған компания) сайтта көрсетілген тауарларды сатып алу-сату шартын жасасуға арналған жария ұсыныс болып табылады.',
+    'legal.offer.p2': '2. Тапсырыс сайтта рәсімдеу расталғаннан кейін қабылданды деп саналады. Баға теңгемен көрсетілген. Жеткізу бөлек төленеді, тапсырыс 15 000 ₸-ден асса тегін.',
+    'legal.offer.p3': '3. Жазылым жеке кабинетте тоқтатылғанға дейін әрекет етеді. Үзіліс немесе тоқтатуды кез келген уақытта айыппұлсыз рәсімдеуге болады, келесі жеткізулер бас тартылады.',
+    'legal.privacy.title': 'Құпиялылық саясаты',
+    'legal.privacy.p1': '1. Біз тек тапсырысты орындауға қажет деректерді жинаймыз: аты, телефон, email және жеткізу мекенжайы.',
+    'legal.privacy.p2': '2. Бұл демо-нұсқада деректер тек браузеріңізде (localStorage) сақталады және ешқайда жіберілмейді.',
+    'legal.privacy.p3': '3. Нақты жобада деректер қорғалған серверлерде сақталады және тек жеткізу қызметтері мен төлем жүйелеріне беріледі. Деректерді жоюды кез келген уақытта сұрауға болады.'
   },
 
   en: {
@@ -298,7 +334,7 @@ const I18N = {
     'p.acc-v60': 'Ceramic V60 dripper', 'p.acc-filters': 'V60 paper filters ×100', 'p.acc-scale': 'Brew scale 0.1 g', 'p.acc-kettle': 'Gooseneck kettle 0.9 L',
 
     'pp.photo': 'Photo', 'pp.buy': 'Purchase type', 'pp.once': 'One-time purchase', 'pp.sub': 'Subscribe', 'pp.weight': 'Weight', 'pp.grind': 'Grind',
-    'pp.perk1': 'Roast date on every bag', 'pp.perk2': 'Free delivery over 15,000 ₸', 'pp.cross': 'Often bought together',
+    'pp.perk1': 'Roast date on every bag', 'pp.perk3': '12-month warranty', 'pp.perk2': 'Free delivery over 15,000 ₸', 'pp.cross': 'Often bought together',
     'spec.country': 'Country', 'spec.alt': 'Altitude', 'spec.m': 'm', 'spec.proc': 'Process', 'spec.q': 'Q-grader score', 'spec.roast': 'Roasted', 'spec.roastV': 'Every Tuesday', 'spec.pack': 'In the box',
     'pd.coffee': '{name}: {country}, {proc} process. In the cup: {notes}. Roasted in small batches for your brewing method.',
     'pd.drip': 'Freshly ground coffee in a handy drip bag: hang it on your cup, add hot water and enjoy in three minutes.',
@@ -348,6 +384,24 @@ const I18N = {
 
     'footer.about': 'Specialty coffee roasted in Almaty and delivered across Kazakhstan.', 'footer.nav': 'Sections', 'footer.contacts': 'Contacts',
     'footer.addr': 'Almaty, Abay Ave. 10', 'footer.hours': 'Daily 9:00–20:00', 'footer.news': 'Newsletter', 'footer.newsText': 'Get 10% off your first order when you subscribe.',
-    'footer.subscribe': 'Subscribe', 'footer.ok': 'Done! Your promo code: NOMAD10', 'footer.offer': 'Terms', 'footer.privacy': 'Privacy', 'footer.demo': 'portfolio demo site'
+    'footer.subscribe': 'Subscribe', 'footer.ok': 'Done! Your promo code: NOMAD10', 'footer.offer': 'Terms', 'footer.privacy': 'Privacy', 'footer.demo': 'portfolio demo site',
+    'theme.dark': 'Switch to dark theme',
+    'theme.light': 'Switch to light theme',
+    'cart.aria': 'Cart, items: {n}',
+    'meta.home': 'Fresh-roasted specialty coffee every week, delivered across Kazakhstan. Beans, drip bags, accessories and a subscription with 15% off.',
+    'meta.catalog': 'Specialty coffee shop: 250 g and 1 kg beans, drip bags and accessories. Filter by brew method, region and flavour.',
+    'meta.sub': 'Coffee subscription builder: pick volume, flavour and delivery schedule, 15% off every delivery.',
+    'meta.guide': 'Coffee brewing guides: V60 pour-over, French press and Turkish cezve. Step-by-step instructions with ratios and temperatures.',
+    'meta.about': 'Nomad Roast: specialty coffee roasters from Almaty. We work directly with farmers and roast in small batches.',
+    'meta.default': 'Nomad Roast: specialty coffee with delivery and subscription.',
+    'legal.demo': 'Demo text for a portfolio, not a legal document.',
+    'legal.offer.title': 'Public offer',
+    'legal.offer.p1': '1. This document is a public offer by Nomad Roast (a fictional company) to conclude a sales contract for the goods presented on the website.',
+    'legal.offer.p2': '2. An order is accepted once checkout is confirmed on the website. Prices are in tenge. Delivery is paid separately and is free for orders from 15,000 ₸.',
+    'legal.offer.p3': '3. A subscription runs until cancelled in your account. You can pause or cancel at any time without penalty and later deliveries are cancelled.',
+    'legal.privacy.title': 'Privacy policy',
+    'legal.privacy.p1': '1. We collect only the data needed to fulfil your order: name, phone, email and delivery address.',
+    'legal.privacy.p2': '2. In this demo, data is stored only in your browser (localStorage) and is not sent anywhere.',
+    'legal.privacy.p3': '3. In a real project, data is stored on secure servers and shared only with delivery services and payment providers. You can request deletion at any time.'
   }
 };

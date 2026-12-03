@@ -7,6 +7,8 @@
   <meta name="description" content="Nomad Roast: свежая обжарка спешелти-кофе каждую неделю с доставкой до двери. Зерно, дрип-пакеты, аксессуары и подписка со скидкой 15%.">
   <meta property="og:title" content="Nomad Roast — спешелти-кофе">
   <meta property="og:type" content="website">
+  <meta property="og:description" content="Nomad Roast: свежая обжарка спешелти-кофе каждую неделю с доставкой до двери.">
+  <script>try{var d=JSON.parse(localStorage.getItem("nomad-roast-v1")||"{}");document.documentElement.dataset.theme=d.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23C85A32'/%3E%3Ccircle cx='50' cy='50' r='24' fill='%23F9F7F2'/%3E%3Cpath d='M36 52q14-14 28-4' stroke='%23C85A32' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,7 +22,7 @@
   <footer class="footer" id="ftr"></footer>
 
   <div class="overlay" id="overlay" data-act="close-all" hidden></div>
-  <aside class="drawer" id="drawer" aria-label="Cart" aria-hidden="true"></aside>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Cart" aria-hidden="true"></aside>
   <div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search" hidden></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
