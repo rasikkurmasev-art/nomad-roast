@@ -1,0 +1,15 @@
+{
+  "name": "nomad-roast",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nomad Roast: demo specialty coffee e-commerce (portfolio)",
+  "scripts": {
+    "test": "node tests/i18n-check.js && node tests/e2e.js",
+    "test:i18n": "node tests/i18n-check.js",
+    "test:e2e": "node tests/e2e.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "playwright": "^1.48.0"
+  }
+}
