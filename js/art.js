@@ -4,17 +4,31 @@ const Art = (function () {
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
 
   function bag(p) {
-    var c = p.color, label = esc(p.label || 'COFFEE');
+    var c = p.color, label = esc(p.label || 'COFFEE'), n = 0, i;
+    var seed = String(p.id || p.label || p.name || '');
+    for (i = 0; i < seed.length; i++) n += seed.charCodeAt(i);
+    var band = '', k = n % 4, light = 'rgba(255,255,255,.3)';
+    if (k === 0) { for (i = 0; i < 9; i++) band += '<path d="M' + (28 + i * 18) + ' 82L' + (52 + i * 18) + ' 50" stroke="' + light + '" stroke-width="4"/>'; }
+    else if (k === 1) { for (i = 0; i < 7; i++) { band += '<circle cx="' + (42 + i * 19) + '" cy="58" r="3" fill="' + light + '"/><circle cx="' + (51 + i * 19) + '" cy="72" r="3" fill="' + light + '"/>'; } }
+    else if (k === 2) { band = '<path d="M30 60q8-8 16 0t16 0 16 0 16 0 16 0 16 0 16 0 16 0M30 74q8-8 16 0t16 0 16 0 16 0 16 0 16 0 16 0 16 0" fill="none" stroke="' + light + '" stroke-width="3"/>'; }
+    else { for (i = 0; i < 5; i++) band += '<circle cx="' + (50 + i * 25) + '" cy="66" r="' + (i % 2 ? 7 : 11) + '" fill="none" stroke="' + light + '" stroke-width="3"/>'; }
+    var shape = 'M45 28h110l12 22v178a8 8 0 0 1-8 8H41a8 8 0 0 1-8-8V50z';
     return '<svg viewBox="0 0 200 250" role="img" aria-label="' + esc(p.name) + '">' +
+      '<defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".3" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".16"/></linearGradient>' +
+      '<clipPath id="cb"><rect x="33" y="50" width="134" height="32"/></clipPath></defs>' +
       '<ellipse cx="100" cy="239" rx="68" ry="7" fill="rgba(28,25,23,.12)"/>' +
-      '<path d="M45 28h110l12 22v178a8 8 0 0 1-8 8H41a8 8 0 0 1-8-8V50z" fill="' + c + '"/>' +
+      '<path d="' + shape + '" fill="' + c + '"/>' +
+      '<g clip-path="url(#cb)">' + band + '</g>' +
       '<path d="M45 28h110l12 22H33z" fill="rgba(0,0,0,.2)"/>' +
-      '<rect x="55" y="82" width="90" height="108" rx="5" fill="#F9F7F2"/>' +
-      '<text x="100" y="104" text-anchor="middle" font-size="8" letter-spacing="2" font-weight="800" fill="#1C1917" font-family="Manrope,Arial,sans-serif">NOMAD ROAST</text>' +
-      '<line x1="72" y1="114" x2="128" y2="114" stroke="' + c + '" stroke-width="2"/>' +
-      '<text x="100" y="142" text-anchor="middle" font-size="12" font-weight="800" fill="#1C1917" font-family="Manrope,Arial,sans-serif">' + label + '</text>' +
-      '<text x="100" y="160" text-anchor="middle" font-size="7" fill="#5b544d" font-family="Inter,Arial,sans-serif">SPECIALTY COFFEE</text>' +
-      '<circle cx="100" cy="176" r="5" fill="' + c + '"/></svg>';
+      '<path d="M52 28l-8 22M148 28l8 22" stroke="rgba(255,255,255,.25)" stroke-width="1.5"/>' +
+      '<rect x="55" y="92" width="90" height="100" rx="5" fill="#F9F7F2"/>' +
+      '<text x="100" y="112" text-anchor="middle" font-size="8" letter-spacing="2" font-weight="800" fill="#1C1917" font-family="Manrope,Arial,sans-serif">NOMAD ROAST</text>' +
+      '<line x1="72" y1="121" x2="128" y2="121" stroke="' + c + '" stroke-width="2"/>' +
+      '<text x="100" y="147" text-anchor="middle" font-size="12" font-weight="800" fill="#1C1917" font-family="Manrope,Arial,sans-serif">' + label + '</text>' +
+      '<text x="100" y="164" text-anchor="middle" font-size="7" fill="#5b544d" font-family="Inter,Arial,sans-serif">SPECIALTY COFFEE</text>' +
+      '<circle cx="100" cy="178" r="5" fill="' + c + '"/>' +
+      '<path d="' + shape + '" fill="url(#gl)"/>' +
+      '<path d="M43 52v180" stroke="rgba(255,255,255,.18)" stroke-width="1.5"/></svg>';
   }
 
   function drip(p) {
@@ -73,17 +87,24 @@ const Art = (function () {
   function slide(p, i) { return i === 1 ? beans() : i === 2 ? cup() : main(p); }
 
   function hero() {
+    var beans = [[88, 408, -25, 1.1, 0], [150, 458, 20, 1, .6], [438, 436, 30, 1.15, 1.2], [412, 120, -15, .8, .3], [96, 160, 40, .75, .9], [468, 250, 10, .7, 1.5]];
+    var beanSvg = function (b) {
+      return '<g transform="translate(' + b[0] + ' ' + b[1] + ') rotate(' + b[2] + ') scale(' + b[3] + ')"><g class="hbean" style="animation-delay:-' + b[4] + 's">' +
+        '<ellipse rx="22" ry="14" style="fill:var(--bean)"/><path d="M-18 0q18-9 36 0" fill="none" stroke="#F9F7F2" stroke-width="3" stroke-linecap="round" opacity=".7"/></g></g>';
+    };
     return '<svg viewBox="0 0 520 520" role="img" aria-label="V60 pour-over">' +
-      '<circle cx="260" cy="270" r="214" fill="#C85A32"/>' +
-      '<circle cx="260" cy="270" r="214" fill="url(#hg)" opacity=".25"/>' +
       '<defs><radialGradient id="hg" cx="30%" cy="25%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>' +
+      '<g class="ly" style="--k:6"><circle cx="260" cy="270" r="214" fill="#C85A32"/><circle cx="260" cy="270" r="214" fill="url(#hg)" opacity=".25"/>' +
+      '<circle class="hring" cx="260" cy="270" r="236" fill="none" stroke="#C85A32" stroke-width="2" stroke-dasharray="3 14" stroke-linecap="round"/></g>' +
+      '<g class="ly" style="--k:16">' + beans.slice(3).map(beanSvg).join('') + '</g>' +
+      '<g class="ly" style="--k:10">' +
       '<path d="M170 140h180l-44 150H214z" fill="#F9F7F2" stroke="#1C1917" stroke-width="7" stroke-linejoin="round"/>' +
       '<rect x="206" y="290" width="108" height="22" rx="5" fill="#1C1917"/>' +
       '<path d="M190 312h140v62a44 44 0 0 1-44 44h-52a44 44 0 0 1-44-44z" fill="#EFECE6" stroke="#1C1917" stroke-width="7"/>' +
       '<path d="M330 330h22a26 26 0 0 1 0 52h-26" fill="none" stroke="#1C1917" stroke-width="7"/>' +
-      '<path d="M222 98c-14-16 14-28 0-52M262 102c-14-16 14-28 0-52M302 98c-14-16 14-28 0-52" fill="none" stroke="#F9F7F2" stroke-width="6" stroke-linecap="round" opacity=".85"/>' +
-      '<g fill="#1C1917"><ellipse cx="96" cy="430" rx="22" ry="14" transform="rotate(-25 96 430)"/><ellipse cx="146" cy="462" rx="20" ry="13" transform="rotate(20 146 462)"/><ellipse cx="430" cy="440" rx="22" ry="14" transform="rotate(30 430 440)"/></g>' +
-      '<path d="M82 428q14-9 28-3M133 462q14-7 26 1M417 438q14-9 28-1" fill="none" stroke="#F9F7F2" stroke-width="3" stroke-linecap="round"/></svg>';
+      '<circle class="hdrop" cx="260" cy="316" r="5" fill="#5d3b25"/><circle class="hdrop d2" cx="260" cy="316" r="4" fill="#5d3b25"/>' +
+      '<g fill="none" stroke="#F9F7F2" stroke-width="6" stroke-linecap="round"><path class="hsteam" d="M222 98c-14-16 14-28 0-52"/><path class="hsteam s2" d="M262 102c-14-16 14-28 0-52"/><path class="hsteam s3" d="M302 98c-14-16 14-28 0-52"/></g></g>' +
+      '<g class="ly" style="--k:24">' + beans.slice(0, 3).map(beanSvg).join('') + '</g></svg>';
   }
 
   return { main: main, slide: slide, hero: hero, beans: beans, cup: cup };
